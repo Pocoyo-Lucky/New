@@ -1,2 +1,2 @@
 ﻿
-Console.WriteLine("Holas");
+Console.WriteLine("Hola Pokemon");
